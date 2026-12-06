@@ -9,9 +9,18 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="FORJA">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADw0lEQVR4Xu3dwW7TQBAGYKfKc8ITICou7YVW3DgheoAD7YH2RYMgEhIoG3s88dq7/T71GBN7svyzu07d3eHtuwFOuVIWSvbDTnE4TXJQTo6D5KBgb2xgzkGYOQeSgzhLWc6sVhSH4mrFcoUCE1JMSImTHEgO4iQHkoM4m2AUaStoK8RJDiQHcZIDyUGc5EByEGcTjCJtBW2FOMlBOTn8OiQlfh0Scw7izDmQHMTZBKNIW0FbIU5yIDmIkxyUk8P2OSW2zzHnIG4/eLQPBSakaCvESQ4kB3GSA8lBnORAchDnm2AUaStoK8RJDiQHcZKDTSXH/cP4B/Lp/fhrOrO9slRPjiklGIapL+vGJsty9ftv2Vf7mViCo/uHeidWrQIn32irZak4OO4mdJP/3L2C8bHhstRqKx/jI+No9oFNmH11sw+MaGH73N+vPGn5stRKDhokOZolOViR5GiW5GBFkqNZyyfH5QbHbWEn43P6LsnyVWjSsSzLlX241FK2dIpnzp68hct+ie3zM6d4NPqC89a98bHou2eMVvU2e/Ph6jAMmZ/hZu6++GSZ09v4sYu7echUYL/9JzBs/wy3LFM92+cUXW61shyrlYxE9SQHkuPVSiSHttK7xODQVuigrXxYfEOlqi/puwoT9Z8cnY2MYWjiilqYc/Q3Mo7qXFf/ycEasg/GT4xLasj84QOrFcqrlcyNGbYv8/l6MH7vEqNDW6HpTTAyEksGyYHkeLUkB0tIf/u8gm/XFd5kBXWuK/Ht+UbmHHXqWFMLV9TCjbdj1/zeV34kpgIxiTdqZ3AwT2JwNNJWWIPk6J3kYAmSo3eSgyVIjt6tmRw/+tp+6Ezu00lvn++G4XFsfIy+4LzEBvDWj80YrerjdfLyLzE4dsPwVB4fT39OMcPgOGlK2XOl22c+tX+cGR8sZ8mym5A2K5nHE9g+p0hyNEtysCLJ0SzJwYo2nxw/09skXapSlgttgo1utjyP7aKWjP7LTb9g22WpuJSdUYgZhzRnxjXOOGSWWslx/P/9EsmPl+ytgWZCZatl2R2eaz257K83X0fGcahY3dheWXaHl+qDg0ZUnHPQms0vZVmP5KBIcmBwEKetIDmIkxxIDuIkB5KDOMmB5CDOg/Ep0lbQVoiTHEgO4iQHkoM4yYHkIM7XBCnSVtBWiJMcSA7iJAeSgzjJgeQgziYYRdoK2gpxkgPJQZzkQHIQJzmQHMTZBKNIW0FbIU5yIDmIkxxIDuIkB5KDOJtgFGkraCvESQ4kB3GSA8lBnORAchD3CzWLz8Kt1WfBAAAAAElFTkSuQmCC">
-<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADw0lEQVR4Xu3dwW7TQBAGYKfKc8ITICou7YVW3DgheoAD7YH2RYMgEhIoG3s88dq7/T71GBN7svyzu07d3eHtuwFOuVIWSvbDTnE4TXJQTo6D5KBgb2xgzkGYOQeSgzhLWc6sVhSH4mrFcoUCE1JMSImTHEgO4iQHkoM4m2AUaStoK8RJDiQHcZIDyUGc5EByEGcTjCJtBW2FOMlBOTn8OiQlfh0Scw7izDmQHMTZBKNIW0FbIU5yIDmIkxyUk8P2OSW2zzHnIG4/eLQPBSakaCvESQ4kB3GSA8lBnORAchDnm2AUaStoK8RJDiQHcZKDTSXH/cP4B/Lp/fhrOrO9slRPjiklGIapL+vGJsty9ftv2Vf7mViCo/uHeidWrQIn32irZak4OO4mdJP/3L2C8bHhstRqKx/jI+No9oFNmH11sw+MaGH73N+vPGn5stRKDhokOZolOViR5GiW5GBFkqNZyyfH5QbHbWEn43P6LsnyVWjSsSzLlX241FK2dIpnzp68hct+ie3zM6d4NPqC89a98bHou2eMVvU2e/Ph6jAMmZ/hZu6++GSZ09v4sYu7echUYL/9JzBs/wy3LFM92+cUXW61shyrlYxE9SQHkuPVSiSHttK7xODQVuigrXxYfEOlqi/puwoT9Z8cnY2MYWjiilqYc/Q3Mo7qXFf/ycEasg/GT4xLasj84QOrFcqrlcyNGbYv8/l6MH7vEqNDW6HpTTAyEksGyYHkeLUkB0tIf/u8gm/XFd5kBXWuK/Ht+UbmHHXqWFMLV9TCjbdj1/zeV34kpgIxiTdqZ3AwT2JwNNJWWIPk6J3kYAmSo3eSgyVIjt6tmRw/+tp+6Ezu00lvn++G4XFsfIy+4LzEBvDWj80YrerjdfLyLzE4dsPwVB4fT39OMcPgOGlK2XOl22c+tX+cGR8sZ8mym5A2K5nHE9g+p0hyNEtysCLJ0SzJwYo2nxw/09skXapSlgttgo1utjyP7aKWjP7LTb9g22WpuJSdUYgZhzRnxjXOOGSWWslx/P/9EsmPl+ytgWZCZatl2R2eaz257K83X0fGcahY3dheWXaHl+qDg0ZUnHPQms0vZVmP5KBIcmBwEKetIDmIkxxIDuIkB5KDOMmB5CDOg/Ep0lbQVoiTHEgO4iQHkoM4yYHkIM7XBCnSVtBWiJMcSA7iJAeSgzjJgeQgziYYRdoK2gpxkgPJQZzkQHIQJzmQHMTZBKNIW0FbIU5yIDmIkxxIDuIkB5KDOJtgFGkraCvESQ4kB3GSA8lBnORAchD3CzWLz8Kt1WfBAAAAAElFTkSuQmCC">
+<script>
+/* Manifiesto incrustado: permite instalar la app aunque solo se suba este archivo HTML */
+(function(){ if(!/^https?:/.test(location.protocol)) return;
+  var base=location.href.split('#')[0].split('?')[0].replace(/[^\/]*$/,'');
+  var m={name:"FORJA · Entrenamiento en casa",short_name:"FORJA",id:base,start_url:location.href.split('#')[0].split('?')[0],scope:base,display:"standalone",orientation:"portrait",
+    background_color:"#070b14",theme_color:"#070b14",lang:"es",description:"Plan de 4 semanas con visor anatómico 3D",
+    icons:[{src:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAADZElEQVR42u3dsXLTMACAYcnX54SdO4ivHdqlQJlY4OqBDA1DmwdFrHDH4SayZSn6vstIroms/Krs1MT09n2Acw2GgBxXIRoEFAgFQoFQIFAgFAgFQoFAgVAgFAgFAgVCgVAgFAgUCAVCgVAgFAgUCBMISxgKBAqEAqFAKBAoEAqEAqFAoEAoEAqEAqFAoEAoEAqEAoECoUAoEJc/gcwgLGFsVaAkQORMIPMHv0Sz4RJmDMhawhQIuzDswrALwy4M7MKwC8MuDLswsAvjYndhn6aZf/Cwc4QqH6v46/OHDX7q7HD8IfU9jSofq5geik+gj9PJT/nS6xyqfqyGBkbk7Gd1OHuKj1XpXdjZP63D3WITYzXEEMo97s//cMT7qehL3fzRyFg1dS3MKYf6xqrotbDMN5VMgPrGqqVrYS7bVThWljAFs4SZAJYwS1ijY+XrHFRzIjHe/fvURfq6WybL0RJ22ljNHpGavs5xN81MrOwXbQU7bazWPyIhhGGZ85F3U84MO2FU+nms9nn+699kv84hhZD5CLeFrt6lnh6F3E6Zr9MuzH7NLoymd2HFumAXVuGoXrmSYb/mWhibjeoC18LKxdZhrW9U7cLswjKXsObcXPQX7L/t7MJW3C/E60v/84ybKYSQvu/swlaI7XUvf9xT8p1GN5jCLozNJDeYwrUwgmthtLmE5e7CrGG9L2HREob7RNPmNl6BUCAUCAVCgSr3Y+zloLbzTlv7Sut+DO8eL3nq7MfSJ2e7+0LZvpsOKZAv1fsdCBQIBUKBFEiBYPkbTD2N5T4rbjC1rKcx9wZTPkNUcIu7wysidBgVqFyBXnlE8m9xt9hU/M8rPowLzB6qPCKL7sJ+juvunuzCTh2rtY+IXRjOA7HlWCkQCsSG/92TCWQCWcKwhCmQAs17Hrd5bosaGat2CiQ/VY5V8d+BXsZyz2pdC2M1bHCZ8HjiOzyOfV1GbWqsYnrZ7sbEbx7nh4O6xyqm487RwXkgnAdCgVAgUCAUCAVCgUCBUCAUCAUCBUKBqGkCmUFYwrCEoUAoECgQCoQCoUCgQCgQCoQCgQKhQCgQCgQKhAKhQCgQCgQKhAKhQJhAYAlDgVAgFAgUCAVCgVAgUCAUCAVCgVAgUCAUCAVCgUCBUCAUCAUCBWIlvwEjVf0uuLXiswAAAABJRU5ErkJggg==",sizes:"192x192",type:"image/png",purpose:"any"},{src:"data:image/png;base64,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",sizes:"512x512",type:"image/png",purpose:"any"}]};
+  var l=document.createElement('link'); l.rel='manifest'; l.href='data:application/manifest+json,'+encodeURIComponent(JSON.stringify(m)); document.head.appendChild(l);
+})();
+</script>
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAC90lEQVR42u3dsVKDQBRG4SWT59QncGDSJI1x7KwcKbQwKUxeFDsrGRJglwW+M3TGGbj5c+7ukixF8/gUgP/YKAHa2IZCEcAcuNccDXOgLRyyAWMOGHOAOSAcmHa2ogZona0wBwxIYcwB5gBzgDnAHBAOaCtgDjAHwBxgDjAHmAPMAeGAtgLmAHPAzyEBP4eEMQeMOcAcEA5oK2AOMAeYA8wB5rB8DsvnMObAqOGQDhiQQlsBc4A5wBxgDjAHmAPCAW0FYA4wB5gDzIF1mOOl7n7Na7m6tyK/smxyLMHtL1tVMpKXZROKkO6469pe6qTnNuGRa1kShuN4f+qPK8hHxmVJ1Vae69T/OAvyLsscprIm2xOVxVQWzMEczAHmAHOAOZgjz7KMF45Dy8z7rRSOiOGIV/bR2sqh7vMn5F32MZbPO89j4IkueO08UjL+XjBw+bwJYcgR9tHF0Cz3iM6+HnJ62/x3YLBHxFTVM5WFqawZL3OAOZCiesIhHNoKlmyO3bJWWt9L5hiJ3eLW4OdwRXMwx26hd2fSXJcxB3LcGN9MInMa5kCcpyb47Ac33myMLx3aCuzsA1NZMAeYA2FWG8ZN+P3pG/mslln7NNc1g81b5GOGVzSfW/ZflaFA8E0w928MSKGtMAdzgDmYgzkA5mCOmOb4rtQ/X4a9O2Ns3nLqOoNTZfOW8W8+3FL2LDbGP7ef6LkaWgXhaCtLZ9mHHdvRDHbWX6YgZtkNSN2dMZUFczAHc4A5mIM5wBy9+KmYY6qypHo65KXvdHzZj4bMuywJ20qPQlxWsLCWcVnSPnT4es9VXau1PHQ417IUzSX5U+MfPrqvf4XkV5aiuZYBMJWFH1KDOcAcEA5oK2AOMAeYA8wBMAeYA8yBeOGQDmgr0FbAHGAOMAeYA8wB5oBwQFsBmAPMAeYAc4A5wBxgDggHtBUwB8AcYA4wB5gDzAHmgHBAWwFzgDnAHMwB5gBzgDnAHBAOaCtgDjAHmAPMATAHmAPMgXj8AjWLz8IIyjJ9AAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAC90lEQVR42u3dsVKDQBRG4SWT59QncGDSJI1x7KwcKbQwKUxeFDsrGRJglwW+M3TGGbj5c+7ukixF8/gUgP/YKAHa2IZCEcAcuNccDXOgLRyyAWMOGHOAOSAcmHa2ogZona0wBwxIYcwB5gBzgDnAHBAOaCtgDjAHwBxgDjAHmAPMAeGAtgLmAHPAzyEBP4eEMQeMOcAcEA5oK2AOMAeYA8wB5rB8DsvnMObAqOGQDhiQQlsBc4A5wBxgDjAHmAPCAW0FYA4wB5gDzIF1mOOl7n7Na7m6tyK/smxyLMHtL1tVMpKXZROKkO6469pe6qTnNuGRa1kShuN4f+qPK8hHxmVJ1Vae69T/OAvyLsscprIm2xOVxVQWzMEczAHmAHOAOZgjz7KMF45Dy8z7rRSOiOGIV/bR2sqh7vMn5F32MZbPO89j4IkueO08UjL+XjBw+bwJYcgR9tHF0Cz3iM6+HnJ62/x3YLBHxFTVM5WFqawZL3OAOZCiesIhHNoKlmyO3bJWWt9L5hiJ3eLW4OdwRXMwx26hd2fSXJcxB3LcGN9MInMa5kCcpyb47Ac33myMLx3aCuzsA1NZMAeYA2FWG8ZN+P3pG/mslln7NNc1g81b5GOGVzSfW/ZflaFA8E0w928MSKGtMAdzgDmYgzkA5mCOmOb4rtQ/X4a9O2Ns3nLqOoNTZfOW8W8+3FL2LDbGP7ef6LkaWgXhaCtLZ9mHHdvRDHbWX6YgZtkNSN2dMZUFczAHc4A5mIM5wBy9+KmYY6qypHo65KXvdHzZj4bMuywJ20qPQlxWsLCWcVnSPnT4es9VXau1PHQ417IUzSX5U+MfPrqvf4XkV5aiuZYBMJWFH1KDOcAcEA5oK2AOMAeYA8wBMAeYA8yBeOGQDmgr0FbAHGAOMAeYA8wB5oBwQFsBmAPMAeYAc4A5wBxgDggHtBUwB8AcYA4wB5gDzAHmgHBAWwFzgDnAHMwB5gBzgDnAHBAOaCtgDjAHmAPMATAHmAPMgXj8AjWLz8IIyjJ9AAAAAElFTkSuQmCC">
 <style>
 :root{--bg:#070b14;--bg2:#0d1322;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.09);--tx:#eef2ff;--mut:#94a3b8;--dim:#64748b;
 --acc:#ff5f6d;--acc2:#ffc371;--p:#ff2d2d;--s:#ffb000;--ok:#34d399;--r:18px;--safeb:env(safe-area-inset-bottom,0px);--safet:env(safe-area-inset-top,0px)}
@@ -125,6 +134,12 @@ th{color:var(--dim);font-weight:650;font-size:11.5px;text-transform:uppercase;le
 .timer .t span{color:var(--mut);font-size:13px}
 .prow{display:flex;gap:10px;width:100%;max-width:520px;margin:0 auto}
 .prow .btn{flex:1;justify-content:center}
+.modal{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:grid;place-items:center;padding:20px}
+.mbox{width:min(400px,100%);background:#111827;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.mbox p{margin:0 0 18px;font-size:16px;line-height:1.45}
+.mrow{display:flex;gap:10px}.mrow .btn{flex:1;justify-content:center;padding:13px}
+.btn.dng{background:#dc2626;border-color:transparent;color:#fff}
+.player .x{position:relative;z-index:2}
 /* Visor 3D */
 .vwrap{position:fixed;inset:0;z-index:60;background:radial-gradient(900px 600px at 50% 0%,#1b2340,#05070d 70%);display:flex;flex-direction:column}
 .vhead{padding:calc(10px + var(--safet)) 14px 8px;display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
@@ -819,6 +834,16 @@ const KEY='forja.v1';
 const S=Object.assign({week:0, mode:4, done:{}, logs:{}, sound:true}, (()=>{ try{return JSON.parse(localStorage.getItem(KEY))||{};}catch(e){return {};} })());
 const save=()=>{ try{ localStorage.setItem(KEY,JSON.stringify(S)); }catch(e){} };
 const toast=m=>{ const t=$('#toast'); t.textContent=m; t.classList.add('on'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('on'),2200); };
+function ask(msg, ok='Sí', cancel='Cancelar', danger=false){
+  return new Promise(res=>{
+    const m=document.createElement('div'); m.className='modal';
+    m.innerHTML=`<div class="mbox"><p>${msg}</p><div class="mrow"><button class="btn" data-a="0">${cancel}</button><button class="btn ${danger?'dng':'pri'}" data-a="1">${ok}</button></div></div>`;
+    const done=v=>{ m.remove(); document.removeEventListener('keydown',kd); res(v); };
+    const kd=e=>{ if(e.key==='Escape') done(false); if(e.key==='Enter') done(true); };
+    m.onclick=e=>{ if(e.target===m) done(false); const a=e.target.closest('[data-a]'); if(a) done(a.dataset.a==='1'); };
+    document.addEventListener('keydown',kd); document.body.appendChild(m); m.querySelector('[data-a="1"]').focus();
+  });
+}
 const fmtRest=s=> s>=60 ? (s%60? `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}` : `${s/60} min`) : `${s} s`;
 const days=()=> S.mode==4?['A','B','C','D']:['A','B','C'];
 const grad=d=>`linear-gradient(135deg,${DAYS[d].g[0]},${DAYS[d].g[1]})`;
@@ -844,6 +869,22 @@ function nav(){
 window.addEventListener('hashchange',nav);
 function top(){ const ph=PHASES[S.week]; return `<div class="top"><div class="logo"><i>${ICON.hoy.replace('<svg','<svg width="20" height="20" style="color:#fff"')}</i>FORJA</div><div class="pill">${ph.s} · <b>${ph.t}</b></div></div>`; }
 
+/* ---------- Instalación ---------- */
+let instEvt=null;
+window.addEventListener('beforeinstallprompt',e=>{ e.preventDefault(); instEvt=e; const c=document.getElementById('instcard'); if(c) c.querySelector('small').textContent='Tu navegador está listo: toca "Instalar".'; });
+window.addEventListener('appinstalled',()=>{ instEvt=null; toast('¡FORJA quedó instalada!'); nav(); });
+function installCard(){ if(standalone()) return '';
+  return `<div class="card" id="instcard" style="display:flex;gap:12px;align-items:center;margin-bottom:14px"><div style="font-size:26px">📲</div><div style="flex:1;min-width:0"><b>Instala FORJA en este dispositivo</b><br><small style="color:var(--mut)">${location.protocol==='file:'?'Abierta como archivo local: revisa cómo instalarla.':'Ícono propio, pantalla completa y sin barra del navegador.'}</small></div><button class="btn pri" data-install>Instalar</button></div>`; }
+async function doInstall(){
+  if(instEvt){ instEvt.prompt(); try{ await instEvt.userChoice; }catch(e){} instEvt=null; return; }
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  let msg;
+  if(location.protocol==='file:') msg='Abriste FORJA directamente como archivo (dirección <b>file://</b>). Así funciona completa como página, pero <b>Chrome solo permite instalar apps desde una dirección https</b>. Súbela gratis a GitHub Pages (2–3 minutos, pasos en la Guía) y ábrela desde esa dirección para instalarla.';
+  else if(ios) msg='En iPhone/iPad abre esta dirección en <b>Safari</b>, toca el botón <b>Compartir</b> y elige <b>"Agregar a inicio"</b>.';
+  else msg='Abre el menú <b>⋮</b> de Chrome y elige <b>"Instalar app"</b> o <b>"Agregar a pantalla principal"</b>. En computadora también aparece un ícono de instalar en la barra de direcciones. Si no aparece, recarga la página una vez.';
+  if(!(await ask(msg,'Entendido','Ver guía de instalación'))) location.hash='#/guia';
+}
+
 /* ---------- HOY ---------- */
 function nextDay(){ return days().find(d=>!isDone(S.week,d)); }
 function vHoy(){
@@ -855,7 +896,7 @@ function vHoy(){
       <div class="meta"><span>⏱ ~${sessionMinutes(nd,S.week,S.mode)} min</span><span>🏋️ ${dayList(nd,S.mode).length} ejercicios</span><span>🎯 RIR ${ph.rir}</span></div>
       <button class="big-btn" data-go="#/dia/${nd}">${ICON.play} Ver y comenzar</button></div>`; }
   else hero=`<div class="hero" style="background:linear-gradient(135deg,#11998e,#38ef7d)"><div class="kick">${ph.s} completada</div><h1>¡Gran trabajo! 💪</h1><div class="meta">Pasa a la siguiente semana del plan.</div>${S.week<3?`<button class="big-btn" data-week="${S.week+1}">Ir a la semana ${S.week+2} →</button>`:''}</div>`;
-  return top()+`<p class="sub">Hola David 👋 · Progreso del plan: <b style="color:#fff">${doneN}/${total}</b> sesiones</p>
+  return top()+installCard()+`<p class="sub">Hola David 👋 · Progreso del plan: <b style="color:#fff">${doneN}/${total}</b> sesiones</p>
   <div style="margin:14px 0 18px">${hero}</div>
   <div class="chips">${PHASES.map((p,i)=>`<button class="chip ${i==S.week?'on':''}" data-week="${i}">Semana ${i+1}</button>`).join('')}</div>
   <div class="card phase" style="margin-top:12px"><div class="bar" style="background:${ph.color}"></div><div><h3>${ph.t}</h3><p class="sub" style="margin-top:4px">${ph.txt}</p></div></div>
@@ -932,11 +973,17 @@ function vGuia(){
   const prot=Math.round(69*1.6);
   return top()+`<h1>Guía del plan</h1><p class="sub">Explicado como en clase: primero el concepto, luego la aplicación práctica.</p>
   <div class="grid prose" style="margin-top:14px">
-  <div class="card"><h3>📲 Instalar en tu celular</h3>
-   <p><b>1. Publica la carpeta</b> (una sola vez): entra a <b>app.netlify.com/drop</b> desde tu computadora y arrastra la carpeta <i>forja-app</i>. Te dará una dirección https.</p>
-   <p><b>2. Android (Chrome):</b> abre la dirección → menú ⋮ → <b>Instalar app</b> o <b>Agregar a pantalla principal</b>.</p>
-   <p><b>3. iPhone (Safari):</b> abre la dirección → botón Compartir → <b>Agregar a inicio</b>.</p>
-   <p>Desde el ícono se abre a pantalla completa y funciona sin internet. Tus registros se guardan en el propio teléfono. En la app instalada el visor 3D se abre como ventana dentro de la app; en el navegador se abre en una ventana nueva.</p></div>
+  <div class="card"><h3>📲 Instalar con GitHub Pages (gratis)</h3>
+   <p>Chrome solo instala apps que se abren desde una dirección <b>https</b>. GitHub Pages te la da gratis y no necesitas usar la terminal:</p>
+   <ol style="color:#cbd5e1;padding-left:20px">
+    <li>Crea o abre tu cuenta en <b>github.com</b> y toca <b>New repository</b>. Nombre: <b>forja</b>. Visibilidad: <b>Public</b> (en el plan gratuito Pages requiere repositorio público). Crear.</li>
+    <li>En el repositorio vacío toca <b>uploading an existing file</b> y arrastra <b>todos los archivos</b> que vienen dentro de la carpeta <i>forja-app</i> (index.html, manifest, sw.js e íconos). Toca <b>Commit changes</b>.<br><small>¿Solo tienes el HTML? Súbelo renombrado como <b>index.html</b>: también se puede instalar.</small></li>
+    <li>Ve a <b>Settings → Pages</b>. En <i>Source</i> elige <b>Deploy from a branch</b>, rama <b>main</b>, carpeta <b>/ (root)</b> y toca <b>Save</b>.</li>
+    <li>Espera 1–2 minutos. Tu app quedará en <b>https://TU-USUARIO.github.io/forja/</b></li>
+    <li><b>Android:</b> abre esa dirección en Chrome → botón <b>Instalar</b> de la pantalla Hoy, o menú ⋮ → <b>Instalar app</b>.<br><b>Computadora:</b> ícono de instalar en la barra de direcciones de Chrome.<br><b>iPhone:</b> Safari → Compartir → <b>Agregar a inicio</b>.</li>
+   </ol>
+   <p><b>¿Y abrir el HTML directo en Chrome?</b> Funciona completo como página (plan, sesión guiada y 3D) haciendo doble clic en el archivo, pero desde una dirección <i>file://</i> Chrome no ofrece instalarla. Para tener el ícono de app usa GitHub Pages.</p>
+   <p>Tus registros se guardan en cada dispositivo. Usa <b>Progreso → Exportar respaldo</b> para pasarlos de uno a otro.</p></div>
   <div class="card"><h3>🧠 Los 4 conceptos que gobiernan tu plan</h3>
    <p><b>Volumen.</b> Es el número de series efectivas por músculo por semana. Existe una relación dosis-respuesta: más series producen más hipertrofia hasta cierto punto (Schoenfeld 2017). El ACSM 2026 sugiere ~10 series semanales por grupo muscular para hipertrofia; tu plan arranca cerca de ahí y sube.</p>
    <p><b>Intensidad relativa (RIR).</b> "Repeticiones en reserva": cuántas más podrías hacer con buena técnica. RIR 2 = te detienes cuando quedan 2. No es obligatorio llegar al fallo: el ACSM 2026 no encontró beneficios consistentes en entrenar al fallo en adultos sanos.</p>
@@ -964,11 +1011,12 @@ function bind(){
   document.querySelectorAll('[data-3d]').forEach(b=>b.onclick=()=>open3D(b.dataset['3d']));
   document.querySelectorAll('[data-cue]').forEach(b=>b.onclick=()=>$('#cue-'+b.dataset.cue).classList.toggle('on'));
   document.querySelectorAll('[data-play]').forEach(b=>b.onclick=()=>startPlayer(b.dataset.play));
+  document.querySelectorAll('[data-install]').forEach(b=>b.onclick=doInstall);
   const g=id=>document.getElementById(id);
   if(g('exp')) g('exp').onclick=()=>{ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:'application/json'})); a.download='forja-respaldo.json'; a.click(); };
   if(g('imp')) g('imp').onclick=()=>{ const i=document.createElement('input'); i.type='file'; i.accept='.json'; i.onchange=()=>{ const r=new FileReader(); r.onload=()=>{ try{ Object.assign(S,JSON.parse(r.result)); save(); nav(); toast('Respaldo importado'); }catch(e){ toast('Archivo no válido'); } }; r.readAsText(i.files[0]); }; i.click(); };
   if(g('snd')) g('snd').onclick=()=>{ S.sound=!S.sound; save(); nav(); };
-  if(g('rst')) g('rst').onclick=()=>{ if(confirm('¿Borrar sesiones completadas y registros de carga? Esta acción no se puede deshacer.')){ S.done={}; S.logs={}; S.week=0; save(); nav(); } };
+  if(g('rst')) g('rst').onclick=async()=>{ if(await ask('¿Borrar sesiones completadas y registros de carga? Esta acción no se puede deshacer.','Borrar todo','Cancelar',true)){ S.done={}; S.logs={}; S.week=0; save(); nav(); toast('Plan reiniciado'); } };
 }
 
 /* ---------- Visor 3D: ventana nueva o ventana interna ---------- */
@@ -1018,10 +1066,27 @@ function startPlayer(d){
   const list=dayList(d,S.mode); const steps=[];
   list.forEach(id=>{ const n=setsOf(id,S.week,S.mode,d); for(let k=0;k<n;k++) steps.push({id,k,n}); });
   PL={d,steps,i:0,rest:0,restMax:0,t0:Date.now(),timer:null}; lock(true); beep(660,0.08);
-  $('#player').classList.add('on'); document.body.style.overflow='hidden'; drawPlayer();
+  $('#player').classList.add('on'); document.body.style.overflow='hidden'; history.pushState({forjaPlayer:1},''); drawPlayer();
   clearInterval(PL.clock); PL.clock=setInterval(()=>{ const el=$('#pclock'); if(el){ const s=(Date.now()-PL.t0)/1000|0; el.textContent=`${s/60|0}:${String(s%60).padStart(2,'0')}`; } },1000);
 }
-function closePlayer(){ clearInterval(PL.timer); clearInterval(PL.clock); PL=null; lock(false); $('#player').classList.remove('on'); document.body.style.overflow=''; nav(); }
+function closePlayer(fromBack){
+  if(!PL) return;
+  clearInterval(PL.timer); clearInterval(PL.clock); PL=null; lock(false);
+  $('#player').classList.remove('on'); $('#player').innerHTML=''; document.body.style.overflow='';
+  if(!fromBack && history.state && history.state.forjaPlayer){ ignorePop=true; history.back(); }
+  nav();
+}
+let ignorePop=false, asking=false;
+async function askExit(){
+  if(!PL || asking) return; asking=true;
+  const ok=await ask('¿Salir de la sesión guiada? Las series que ya registraste se conservan.','Salir de la sesión','Seguir entrenando',true);
+  asking=false; if(ok) closePlayer();
+}
+window.addEventListener('popstate',()=>{
+  if(ignorePop){ ignorePop=false; return; }
+  if(PL){ history.pushState({forjaPlayer:1},''); askExit(); }   // botón Atrás del teléfono: pregunta antes de salir
+});
+document.addEventListener('keydown',e=>{ if(e.key==='Escape' && PL && !document.querySelector('.modal')) askExit(); });
 function drawPlayer(){
   const st=PL.steps[PL.i], e=EX[st.id], r=rxOf(st.id,S.week), pct=PL.i/PL.steps.length*100;
   const last=(S.logs[st.id]||[]).slice(-1)[0]||{};
@@ -1049,7 +1114,7 @@ function drawPlayer(){
    <div class="pmain">${main}</div>
    ${PL.rest>0||!nextSt?'':`<p class="sub" style="text-align:center;font-size:13px">Después: ${EX[nextSt.id].n}</p>`}`;
   const g=id=>document.getElementById(id);
-  g('pclose').onclick=()=>{ if(confirm('¿Salir de la sesión? Las series registradas se conservan.')) closePlayer(); };
+  g('pclose').onclick=askExit;
   g('pnext').onclick=()=>{ const j=PL.steps.findIndex((s,j)=>j>PL.i && s.id!==st.id); clearInterval(PL.timer); PL.rest=0; if(j<0) return finish(); PL.i=j; drawPlayer(); };
   if(g('pdone')) g('pdone').onclick=()=>{
     (S.logs[st.id]=S.logs[st.id]||[]).push({d:Date.now(), w:S.week, kg:+(g('ikg').value||0), reps:+(g('irp').value||0)}); save();
